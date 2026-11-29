@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Pedro Macedo
 
-🎯 **QA Júnior** | Vindo de suporte e implantação de ERP | Testes manuais, automação com Cypress e cenários BDD com Gherkin  
+🎯 **QA Júnior** | Testes manuais, automação com Cypress e cenários BDD com Gherkin  
 🏥 Venho de suporte e implantação de ERP (fiscal e farmácias de manipulação) e estou migrando para qualidade de software  
 🌎 Inglês fluente | Brasil 🇧🇷 | Aberto a oportunidades  
 
