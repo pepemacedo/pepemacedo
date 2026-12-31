@@ -1,6 +1,5 @@
 <img src="assets/banner.png" width="100%" alt="Pedro Macedo, QA Júnior. O que eu faço: testes manuais, automação com Cypress e cenários BDD com Gherkin. Certificação CTFL pendente.">
 
-🎯 **QA JR** | Testes manuais, automação com Cypress e cenários BDD com Gherkin  
 🏥 Atuo em implantação e suporte de ERP, onde aplico práticas de QA no dia a dia: homologação, validação de configurações e análise de logs  
 🌎 Inglês B2+, usado em reuniões com clientes internacionais | Brasil 🇧🇷 | Aberto a oportunidades  
 
