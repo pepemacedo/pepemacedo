@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Pedro Macedo
 
-🎯 **QA em formação** | Testes manuais, automação com Cypress e cenários BDD com Gherkin  
+🎯 **QA JR** | Testes manuais, automação com Cypress e cenários BDD com Gherkin  
 🏥 Venho de suporte e implantação de ERP (fiscal e farmácias de manipulação) e estou migrando para qualidade de software  
 🌎 Inglês B2+, usado em reuniões com clientes internacionais | Brasil 🇧🇷 | Aberto a oportunidades  
 
